@@ -4,6 +4,6 @@
 
 ##To start installing please go to "Install Page"
 
-##To open a port on a CentOS, Please go to "Opening Port" Page.
+##To open a port on a CentOS, Please go to "[Openning a Port](https://github.com/CaptainDuck/How-to-install-a-MCPE-PocketMine-server-on-CentOS-7-Linux/wiki/Openning-a-Port)" Page.
 
 
