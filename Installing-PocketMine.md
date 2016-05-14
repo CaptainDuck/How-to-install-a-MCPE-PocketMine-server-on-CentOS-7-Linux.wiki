@@ -56,7 +56,7 @@ and Finally..
 To start our server enter the command..
 >screen ./start.sh
 
-**Note: To prevent running multiple servers in desame port, i recommend to use screens, like the command above, and to go back to your screen/console enter
+**Note: To prevent running multiple servers in desame port, i recommend to use screens, like the command above, and to go back to your screen/console enter**
 >screen -r
 
 **Another Note: To connect to your server and display online status on Minecraft PE, the port (by default) "19132" must be open..**
