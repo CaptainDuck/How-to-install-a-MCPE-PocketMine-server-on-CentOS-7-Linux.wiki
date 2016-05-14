@@ -29,6 +29,14 @@ To do so.. Enter these commands,
 
 >./installer.sh
 
+If the console says
+>This script is running as root, this is discouraged.
+It is recommended to run it as a normal user as it doesn't need further permissions.
+If you want to run it as root, add the -r flag.
+
+Enter the command..
+>./installer.sh -r
+
 Then..
 
 >wget -N https://raw.githubusercontent.com/PocketMine/php-build-scripts/master/compile.sh
