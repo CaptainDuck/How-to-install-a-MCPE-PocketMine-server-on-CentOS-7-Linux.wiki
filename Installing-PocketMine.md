@@ -1,6 +1,6 @@
 #**Installing PocketMine**
 
->Please Note: All commands MUST be entered in SSH Console
+>**Please Note: All commands MUST be entered in SSH Console**
 
 **First, we need to install the Dependencies..**
 
@@ -53,5 +53,5 @@ To start our server enter the command..
 
 **Another Note: To connect to your server and display online status on Minecraft PE, the port (by default) "19132" must be open..**
 
-## To open a Port, visit [This Page]()
+## To open a Port, visit [This Page](https://github.com/CaptainDuck/How-to-install-a-MCPE-PocketMine-server-on-CentOS-7-Linux/wiki/Openning-a-Port)
 
