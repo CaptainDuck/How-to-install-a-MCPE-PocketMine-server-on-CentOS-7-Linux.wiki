@@ -1,0 +1,1 @@
+Copyright 2016 "Installing a MCPE Server on CentOS" CaptainDuck. All Rights Reserved.
