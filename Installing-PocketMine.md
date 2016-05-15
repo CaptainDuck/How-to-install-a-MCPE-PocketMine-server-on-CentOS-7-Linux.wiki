@@ -39,14 +39,6 @@ Enter the command..
 
 Then..
 
->wget -N https://raw.githubusercontent.com/PocketMine/php-build-scripts/master/compile.sh
-
->chmod +x compile.sh
-
->./compile.sh
-
-and Finally..
-
 >wget -N https://raw.githubusercontent.com/PocketMine/PocketMine-MP/master/start.sh
 
 >chmod +x start.sh
