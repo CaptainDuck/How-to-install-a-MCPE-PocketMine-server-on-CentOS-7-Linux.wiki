@@ -1,7 +1,7 @@
 #Changing your PocketMine Server to ImagicalMine
 **It's pretty easy as you could execute it in few commands.**
 
->**Pls Note: All commands MUST me entered in your SSH Console.**
+>**Pls Note: All commands MUST be entered in your SSH Console.**
 
 >Don't know Genisys? Visit [This Page!](https://imagicalmine.net)
 
