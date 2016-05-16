@@ -1,4 +1,4 @@
-#Changing your PocketMine server to Genisys
+#Changing your PocketMine Server to Genisys
 **It's pretty easy as you could execute it in few commands.**
 
 >**Pls Note: All commands MUST me entered in your SSH Console.**
