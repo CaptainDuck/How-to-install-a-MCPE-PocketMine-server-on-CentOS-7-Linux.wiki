@@ -3,7 +3,7 @@
 
 >**Pls Note: All commands MUST be entered in your SSH Console.**
 
->Don't know Genisys? Visit [This Page!](https://imagicalmine.net)
+>Don't know ImagicalMine? Visit [This Page!](https://imagicalmine.net)
 
 **Okay! Your seconds away to run a ImagicalMine Server!**
 
