@@ -8,6 +8,7 @@
 **Okay! Your seconds away to run a Genisys Server!**
 
 **First of all, we need to go to our PocketMine directory..**
+
 To do so, just enter the command..
 
 `cd (PocketMine Directory)`
