@@ -1,7 +1,7 @@
 #Changing your PocketMine server to Genisys
 **It's pretty easy as you could execute it in few commands.**
 
->**Pls Note: All commands MUST me entered in your SSH Console.
+>**Pls Note: All commands MUST me entered in your SSH Console.**
 
 >Don't know Genisys? Visit [This Page!](https://github.com/iTXTech/Genisys)
 
@@ -20,3 +20,14 @@ To do so, just enter the command..
 Then..
 
 `wget https://jenkins.mcper.cn/job/Genisys-master/lastSuccessfulBuild/artifact/artifact/Genisys_1.1dev-380.phar`
+
+`mv 'Genisys_1.1dev-380.phar' PocketMine-MP.phar`
+
+**Then we reload the server to apply the changes..**
+To do so, enter the command..
+
+`screen -r`
+
+`reload`
+
+**Then your server is now fully a Genisys one!.**
