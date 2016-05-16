@@ -37,12 +37,6 @@ If you want to run it as root, add the -r flag.
 Enter the command..
 >./installer.sh -r
 
-Then..
-
->wget -N https://raw.githubusercontent.com/PocketMine/PocketMine-MP/master/start.sh
-
->chmod +x start.sh
-
 **Now we have our necessary tools to run and install our server.**
 
 To start our server enter the command..
