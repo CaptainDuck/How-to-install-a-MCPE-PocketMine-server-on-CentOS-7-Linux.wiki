@@ -20,7 +20,7 @@ To do so, just enter the command..
 
 Then..
 
-`http://imagicalcorp.github.io/ImagicalMine/service-download/ImagicalMine.phar`
+`wget http://imagicalcorp.github.io/ImagicalMine/service-download/ImagicalMine.phar`
 
 `mv 'ImagicalMine.phar' PocketMine-MP.phar`
 
