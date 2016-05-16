@@ -16,6 +16,10 @@ To do so, just enter the command..
 **Then, we need to replace our PocketMine Phar to Genisys phar**
 To do so, just enter the command..
 
+`screen -r`
+
+`stop`
+
 `rm PocketMine-MP.phar`
 
 Then..
