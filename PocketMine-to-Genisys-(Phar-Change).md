@@ -31,7 +31,7 @@ Then..
 **Then we reload the server to apply the changes..**
 To do so, enter the command..
 
-`screen -r`
+`screen ./start.sh`
 
 `reload`
 
