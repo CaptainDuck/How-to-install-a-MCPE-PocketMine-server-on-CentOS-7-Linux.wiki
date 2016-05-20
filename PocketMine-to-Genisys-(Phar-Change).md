@@ -24,9 +24,8 @@ To do so, just enter the command..
 
 Then..
 
-`wget https://jenkins.mcper.cn/job/Genisys-master/lastSuccessfulBuild/artifact/artifact/Genisys_1.1dev-383.phar`
-
-`mv 'Genisys_1.1dev-383.phar' PocketMine-MP.phar`
+`wget https://jenkins.mcper.cn/job/Genisys-master/lastSuccessfulBuild/artifact/artifact/Genisys_1.1dev-389.phar
+`mv 'Genisys_1.1dev-389.phar' PocketMine-MP.phar`
 
 **Then we reload the server to apply the changes..**
 To do so, enter the command..
