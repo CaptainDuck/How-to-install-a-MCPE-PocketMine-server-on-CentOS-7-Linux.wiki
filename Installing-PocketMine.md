@@ -1,6 +1,6 @@
-#**Installing PocketMine**
+#**Installing PocketMine/ an MCPE Server**
 
->**Please Note: All commands MUST be entered in SSH Console**
+>**Please Note: All commands MUST be entered in SSH Console, also, its in the latest version! :D**
 
 **First, we need to install the Dependencies..**
 
